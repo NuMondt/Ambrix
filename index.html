@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Facilities Management | ApexFM</title>
+  <meta name="description" content="ApexFM delivers integrated facilities management: hard & soft services, compliance, and energy management." />
+  <link rel="stylesheet" href="./styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script defer src="./script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#about">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand" aria-label="Apex Facilities Management">
+        <span class="logo" aria-hidden="true">ApexFM</span>
+        <span class="tagline">Facilities Management</span>
+      </div>
+      <nav class="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="section section--about">
+      <div class="container grid-2">
+        <div>
+          <h1>Integrated Facilities Management, Delivered</h1>
+          <p class="lead">We help organisations run safe, compliant, and efficient spaces through reliable hard & soft services, data-driven maintenance, and a service culture built on trust.</p>
+          <ul class="pillars" role="list">
+            <li>Planned & Reactive Maintenance</li>
+            <li>Compliance & Risk Management</li>
+            <li>Energy & Sustainability</li>
+            <li>24/7 Helpdesk & CAFM</li>
+          </ul>
+        </div>
+        <div class="about-card" aria-hidden="true">
+          <div class="about-stat">
+            <strong>98%</strong>
+            <span>P1 response SLA</span>
+          </div>
+          <div class="about-stat">
+            <strong>500+</strong>
+            <span>sites supported</span>
+          </div>
+          <div class="about-stat">
+            <strong>24/7</strong>
+            <span>national coverage</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Separator 1: Ticker + Testimonials -->
+    <div class="trust-band" role="region" aria-label="Clients that trust us">
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker__track">
+          <span>clients that trust us</span>
+          <span>clients that trust us</span>
+          <span>clients that trust us</span>
+          <span>clients that trust us</span>
+          <span>clients that trust us</span>
+          <span>clients that trust us</span>
+          <span>clients that trust us</span>
+          <span>clients that trust us</span>
+          <span>clients that trust us</span>
+          <span>clients that trust us</span>
+        </div>
+      </div>
+      <div class="testimonials" data-testimonials-region>
+        <ul class="testimonials-grid" aria-live="polite" aria-atomic="true"></ul>
+      </div>
+    </div>
+
+    <section id="services" class="section section--services">
+      <div class="container">
+        <h2>Services</h2>
+        <p class="section-intro">End-to-end facilities management across hard and soft services, tailored to the outcomes that matter to you.</p>
+        <ul class="services-grid" role="list">
+          <li class="service-card">
+            <h3>Hard FM</h3>
+            <p>Mechanical, Electrical & Plumbing (MEP) maintenance, asset lifecycle planning, and statutory inspections.</p>
+          </li>
+          <li class="service-card">
+            <h3>Soft FM</h3>
+            <p>Cleaning, security, landscaping, waste management, and front-of-house services.</p>
+          </li>
+          <li class="service-card">
+            <h3>Compliance</h3>
+            <p>Risk assessments, permits to work, H&S audits, and certified reporting to keep you compliant.</p>
+          </li>
+          <li class="service-card">
+            <h3>Energy Management</h3>
+            <p>Condition monitoring, BMS optimisation, and carbon reduction initiatives to lower costs & emissions.</p>
+          </li>
+          <li class="service-card">
+            <h3>Projects</h3>
+            <p>Small works and refurbishments delivered safely with minimal disruption to your operations.</p>
+          </li>
+          <li class="service-card">
+            <h3>Helpdesk & CAFM</h3>
+            <p>24/7 helpdesk, mobile workforce, and transparent reporting through our CAFM platform.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Separator 2: Ticker + Testimonials -->
+    <div class="trust-band" role="region" aria-label="Clients that trust us">
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker__track">
+          <span>clients that trust us</span>
+          <span>clients that trust us</span>
+          <span>clients that trust us</span>
+          <span>clients that trust us</span>
+          <span>clients that trust us</span>
+          <span>clients that trust us</span>
+          <span>clients that trust us</span>
+          <span>clients that trust us</span>
+          <span>clients that trust us</span>
+          <span>clients that trust us</span>
+        </div>
+      </div>
+      <div class="testimonials" data-testimonials-region>
+        <ul class="testimonials-grid" aria-live="polite" aria-atomic="true"></ul>
+      </div>
+    </div>
+
+    <section id="contact" class="section section--contact">
+      <div class="container">
+        <h2>Contact Us</h2>
+        <p class="section-intro">Tell us about your sites and priorities. We’ll come back within one business day.</p>
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="form-row">
+            <label for="name">Name<span aria-hidden="true">*</span></label>
+            <input id="name" name="name" type="text" autocomplete="name" required />
+            <small class="error" id="error-name"></small>
+          </div>
+          <div class="form-row">
+            <label for="email">Email<span aria-hidden="true">*</span></label>
+            <input id="email" name="email" type="email" autocomplete="email" required />
+            <small class="error" id="error-email"></small>
+          </div>
+          <div class="form-row">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" />
+          </div>
+          <div class="form-row">
+            <label for="message">How can we help?<span aria-hidden="true">*</span></label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <small class="error" id="error-message"></small>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Send message</button>
+            <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> ApexFM. All rights reserved.</p>
+      <address>
+        100 Service Way, London, UK · <a href="mailto:hello@apexfm.example">hello@apexfm.example</a>
+      </address>
+    </div>
+  </footer>
+</body>
+</html>
